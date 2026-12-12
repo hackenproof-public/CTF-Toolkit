@@ -6,7 +6,9 @@ A living list of useful online tools, libraries, and platforms for CTFs (crypto,
 
 ## 🚩 General / Helpers
 - **CyberChef** — Swiss-army knife for transforms/decoding.  
-  https://gchq.github.io/CyberChef/  
+  https://gchq.github.io/CyberChef/
+- **encode-decode.com** - Universal toolkit for encoding, encryption, hashing, and cipher analysis.
+  https://encode-decode.com 
 - **Hex Editor (in-browser)** — quick hex edits.  
   https://hexed.it/  
 - **RapidTables — Converters (ASCII/Hex/Dec/Bin/Base64)**  
